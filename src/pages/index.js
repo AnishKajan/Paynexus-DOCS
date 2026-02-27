@@ -16,8 +16,8 @@ function HomepageHeader() {
           <div className={styles.heroLeft}>
             <div className={styles.logoRow}>
               <img
-                src="/paynexus_favicon/favicon-32x32.png"
-                alt="Paynexus favicon"
+                src="/img/paynexus-orb.png"
+                alt="Paynexus logo"
                 className={styles.logoIcon}
               />
               <span className={styles.logoText}>Paynexus</span>
@@ -25,14 +25,12 @@ function HomepageHeader() {
             </div>
 
             <Heading as="h1" className={styles.heroTitle}>
-              Payment infrastructure
-              <br />
-              for the AI era.
+              Payment infrastructure for the AI era.
             </Heading>
 
             <p className={styles.heroSubtitle}>
-              Compliance-first. AI-native. Built for agents, developers, and the next
-              generation of global commerce using Paynexus as Merchant of Record.
+              Compliance-first and AI-native. Built for agents, developers, and the next
+              generation of global commerce, with Paynexus as your Merchant of Record.
             </p>
 
             <div className={styles.ctaRow}>

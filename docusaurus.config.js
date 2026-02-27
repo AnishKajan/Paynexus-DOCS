@@ -66,7 +66,7 @@ const config = {
         title: 'Paynexus',
         logo: {
           alt: 'Paynexus logo',
-          src: 'img/logo.svg',
+          src: 'img/paynexus-orb.png',
         },
         items: [
           {
