@@ -13,7 +13,12 @@
   --ifm-background-surface-color: #0d0d0d;
   --ifm-navbar-background-color: #000000;
   --ifm-footer-background-color: #000000;
-  --ifm-code-background: #050509;
+
+  /* Text & Heading Colors (Forces light text for the dark aesthetic) */
+  --ifm-font-color-base: #e2e8f0;
+  --ifm-heading-color: #ffffff;
+  --ifm-color-content: #e2e8f0;
+  --ifm-color-content-secondary: #94a3b8;
 
   /* Typography */
   --ifm-font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Inter",
@@ -34,6 +39,8 @@
   /* Code blocks */
   --ifm-code-font-size: 0.9rem;
   --docusaurus-highlighted-code-line-bg: rgba(110, 20, 212, 0.16);
+  --ifm-code-background: #050509;
+  --prism-color: #e2e8f0; /* Brightens default code text */
 
   /* Sidebar / cards */
   --ifm-menu-color-background-active: #111111;
@@ -44,7 +51,7 @@
 html,
 body {
   background-color: #000000;
-  color: #f9fafb;
+  color: var(--ifm-font-color-base);
 }
 
 /* Force dark aesthetic everywhere */
@@ -137,6 +144,7 @@ h4,
 h5,
 h6 {
   letter-spacing: 0.03em;
+  color: var(--ifm-heading-color) !important;
 }
 
 .hero--primary {
@@ -292,4 +300,26 @@ tbody tr:nth-child(2n) {
 .theme-toggle,
 .react-toggle {
   display: none !important;
+}
+
+/* --- Hero Readability Fixes --- */
+
+[class*='heroTitle'] {
+  color: #ffffff !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); /* Adds slight pop against the glow */
+}
+
+[class*='heroSubtitle'] {
+  color: #cbd5e1 !important; /* Slightly dimmer than the header for good hierarchy */
+}
+
+[class*='logoText'],
+[class*='logoPill'],
+[class*='metricLabel'],
+[class*='metricValue'] {
+  color: #f8fafc !important;
+}
+
+[class*='metricLabel'] {
+  color: #94a3b8 !important; /* Muted grey for labels */
 }
